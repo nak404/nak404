@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #222222;
+            --link-color: #0055bb;
+            --secondary-color: #666666;
+            --max-width: 750px;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-family);
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            margin: 0 0 20px 0;
+        }
+
+        .links {
+            margin-top: 15px;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .links a {
+            margin-right: 15px;
+            font-weight: 500;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        .item-date {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            font-family: monospace;
+            display: inline-block;
+            width: 100px;
+        }
+
+        .item-title {
+            font-weight: 600;
+        }
+
+        .item-desc {
+            color: var(--secondary-color);
+            font-size: 0.95rem;
+            margin-top: 2px;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #eeeeee;
+            color: var(--secondary-color);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aman Kumar</h1>
+            <p class="subtitle">AI PhD Student @ IIT Kharagpur</p>
+            <p>
+                My research focuses on <strong>Ambiguity-Aware Learning</strong> within training-free and label-efficient regimes. 
+                I study how to quantify, model, and leverage latent uncertainty in computer vision and medical imaging without relying on dense human annotations or expensive task-specific fine-tuning.
+            </p>
+            <div class="links">
+                <a href="https://github.com/nak404" target="_blank">GitHub</a>
+                <a href="https://scholar.google.com/" target="_blank">Google Scholar</a>
+                <a href="https://www.linkedin.com/in/atyro/" target="_blank">Linkedin</a>
+                <a href="mailto:aman_ai26@kgpian.iitkgp.ac.in">Email</a>
+            </div>
+        </header>
+
+        <section id="news">
+            <h2>News / Updates</h2>
+            <ul>
+                <li>
+                    <span class="item-date">2026-11</span>
+                    Submitted Paper on latent uncertainty to CVPR 2027!
+                </li>
+                <li>
+                    <span class="item-date">2026-07</span>
+                    Started PhD research at IIT Kharagpur.
+                </li>
+            </ul>
+        </section>
+
+       
+
+
+        <footer>
+            <p>&copy; 2026 Aman. Built with plain HTML & CSS.</p>
+        </footer>
+    </div>
+</body>
+</html>
